@@ -11,5 +11,7 @@
   },
   "workers_dev": true,
   "preview_urls": true,
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Branch previews (Workers Builds runs `wrangler preview`, which needs this block).
+  "previews": {}
 }
