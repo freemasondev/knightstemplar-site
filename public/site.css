@@ -303,3 +303,9 @@ img.portrait { display: block; width: auto; max-width: 180px; height: auto; bord
 .prose p, .prose h2 { overflow-wrap: anywhere; }
 .prose h2, .prose h3 { clear: both; }
 .knight-404 { display: block; width: 140px; height: auto; margin: 0 0 1rem; }
+
+/* Footer links: no underline until hover or keyboard focus (site standard, Mark 2026-11-30). */
+footer a { text-decoration: none; }
+footer a:hover, footer a:focus-visible { text-decoration: underline; }
+/* Links inside a line of footer text are bold so they still stand out without an underline. */
+footer .foot-note a { font-weight: 700; }
