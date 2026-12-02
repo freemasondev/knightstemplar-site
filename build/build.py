@@ -1007,3 +1007,14 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# Site Standards A1: preload the homepage hero image (small one on phones).
+def add_preload(index_path, tags):
+    from pathlib import Path as _P
+    p = _P(index_path); s = p.read_text(encoding="utf-8")
+    if tags in s:
+        return
+    s = s.replace('<meta name="viewport" content="width=device-width, initial-scale=1">', '<meta name="viewport" content="width=device-width, initial-scale=1">\n' + tags, 1)
+    p.write_text(s, encoding="utf-8")
+add_preload(__import__("pathlib").Path(__file__).resolve().parent.parent / "public" / "index.html", '<link rel="preload" as="image" href="/img/gekt/golgotha-sm.webp" media="(max-width: 860px)" fetchpriority="high"><link rel="preload" as="image" href="/img/gekt/golgotha.webp" media="(min-width: 861px)" fetchpriority="high">')
