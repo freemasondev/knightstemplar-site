@@ -3,8 +3,11 @@
   // Templar Ed Cloudflare account. Workers Builds deploys `main`.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "knightstemplar-site",
+  "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"

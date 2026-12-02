@@ -1,6 +1,6 @@
 # knightstemplar.dev (Grand Encampment demonstration)
 
-Static demo of a redesigned usagekt.org (Grand Encampment of Knights Templar of the U.S.A.), built for Mark Nielsen to show the Grand Encampment what its site could be. Not an official site: keep the "Demonstration site" bar on every page. Cloudflare Worker `knightstemplar-site` (static assets only) in the Templar Ed Cloudflare account; Workers Builds deploys `main`.
+Static demo of a redesigned usagekt.org (Grand Encampment of Knights Templar of the U.S.A.), built for Mark Nielsen to show the Grand Encampment what its site could be. Not an official site: keep the "Demonstration site" bar on every page. Cloudflare Worker `knightstemplar-site` (static assets plus `src/worker.js`, which 301s www. to the bare domain and noindexes other hosts) in the Templar Ed Cloudflare account; Workers Builds deploys `main`.
 
 - Data: `build/fetch.py` reads usagekt.org (WordPress REST pages, Modern Events Calendar event pages, State News accordions, articles, home-page notices) into `build/data/*.json`. `.github/workflows/refresh.yml` runs it daily and commits only when data changed.
 - Pages: `build/build.py` (section map, cleaner for the Elementor HTML, calendar + `calendar.ics`, State News, magazine, home, contact, old-URL `_redirects`). Run `python3 build/build.py` and commit the regenerated `public/`. Styles `public/site.css`, script `public/site.js`.
