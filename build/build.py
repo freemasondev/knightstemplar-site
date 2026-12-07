@@ -1025,3 +1025,9 @@ def add_preload(index_path, tags):
     s = s.replace('<meta name="viewport" content="width=device-width, initial-scale=1">', '<meta name="viewport" content="width=device-width, initial-scale=1">\n' + tags, 1)
     p.write_text(s, encoding="utf-8")
 add_preload(__import__("pathlib").Path(__file__).resolve().parent.parent / "public" / "index.html", '<link rel="preload" as="image" href="/img/gekt/golgotha-sm.webp" media="(max-width: 860px)" fetchpriority="high"><link rel="preload" as="image" href="/img/gekt/golgotha.webp" media="(min-width: 861px)" fetchpriority="high">')
+
+
+# Site Standards E5: homepage Organization JSON-LD (the demo describes the Grand Encampment; its official site is usagekt.org).
+if __name__ == "__main__":
+    import jsonld
+    jsonld.add_jsonld(__import__("pathlib").Path(__file__).resolve().parent.parent / "public" / "index.html", "Organization", {"sameAs": ["https://www.usagekt.org/"]})
