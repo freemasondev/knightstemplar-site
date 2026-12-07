@@ -1007,6 +1007,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Site Standards D4: privacy policy page and footer link (wording approved by Mark 2026-12-02).
+    # The only emails on the site belong to the Grand Encampment, so questions go to the foundation that runs this demo.
+    import sys as _sys, pathlib as _pl
+    _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+    import privacy_pages
+    privacy_pages.apply(str(_pl.Path(__file__).resolve().parent.parent / "public"), name="Freemason Dev Foundation", privacy=True,
+                        email=False, contact='use the <a href="https://freemason.dev/contact/">Freemason Dev Foundation contact page</a>')
 
 
 # Site Standards A1: preload the homepage hero image (small one on phones).
