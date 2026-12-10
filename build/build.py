@@ -1031,3 +1031,10 @@ add_preload(__import__("pathlib").Path(__file__).resolve().parent.parent / "publ
 if __name__ == "__main__":
     import jsonld
     jsonld.add_jsonld(__import__("pathlib").Path(__file__).resolve().parent.parent / "public" / "index.html", "Organization", {"sameAs": ["https://www.usagekt.org/"]})
+
+
+# Delayed Google tag loader on every page (Site Standards A1, 2026-12-10). Keep last.
+GTG_TAG_ID = "GTM-TC8MHH4V"
+if __name__ == "__main__":
+    import os, gtag_delay
+    gtag_delay.inject(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public"), GTG_TAG_ID)

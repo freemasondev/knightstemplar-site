@@ -10,3 +10,4 @@ Static demo of a redesigned usagekt.org (Grand Encampment of Knights Templar of 
 - Keep it out of search engines while it is a demo: robots meta, `public/robots.txt`, `X-Robots-Tag` in `public/_headers`.
 - No forms that collect personal information; link to usagekt.org's own forms (contact, 40 Mile Project).
 - Keep it accessible (WCAG 2.2 AA, light and dark mode, 390px wide): run an axe check after visual changes. Light/dark toggle per the project standard.
+- Google tag (Site Standards A1, 2026-12-10): the zone's Cloudflare Google tag gateway is switched off for speed. The Worker forwards `/ggg/*` to Google (`tag-gateway.js`) and every page loads the tag late with the `data-gtag-delay` script (added before </head> by `build/gtag_delay.py`), on the first scroll, tap or key press or 4 s after load. This replaces any note above saying the gateway adds the tag. Keep both; don't add another tag.
