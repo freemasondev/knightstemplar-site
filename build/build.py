@@ -388,7 +388,7 @@ def page(path, title, body, desc="", wide=False, crumbs=None):
 <div class="demo-bar" role="note"><div class="wrap"><strong>Demonstration site.</strong> A proposed redesign of <a href="{SRC}/" rel="noopener">usagekt.org</a>, built from its own public content. Not an official Grand Encampment website. <a href="/about-this-demo/">About this demo</a></div></div>
 <header class="site-head">
 <div class="wrap head-row">
-<a class="brand" href="/"><img src="/img/gekt/wordmark.webp" alt="Grand Encampment of Knights Templar of the U.S.A., home" width="306" height="60"></a>
+<a class="brand" href="/"><img src="/img/gekt/wordmark.svg" alt="Grand Encampment of Knights Templar of the U.S.A., home" width="306" height="60"></a>
 <div class="head-tools">
 <a class="head-link" href="/contact/">Contact</a>
 {THEME_BTN}
