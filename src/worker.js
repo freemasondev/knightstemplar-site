@@ -1,3 +1,8 @@
+import { isTagGateway, tagGateway } from "./tag-gateway.js";
+
+// Google tag ID this site's pages load late from /ggg/ (see tag-gateway.js).
+const GTG_TAG = "GTM-TC8MHH4V";
+
 // Small Worker in front of the static site. It sends www. to the bare domain
 // and keeps every other host (workers.dev, branch previews) out of search
 // engines. Everything else is served from the static assets.
@@ -6,6 +11,7 @@ const LIVE = "knightstemplar.dev";
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (isTagGateway(url)) return tagGateway(request, url, GTG_TAG);
     if (url.hostname === "www." + LIVE) {
       url.hostname = LIVE;
       return Response.redirect(url.toString(), 301);
