@@ -884,7 +884,7 @@ def build_home(up):
 </section>
 <section class="split">
 <div class="band"><p class="kicker">Education</p><h2>Templar Education Portal</h2><p>Online courses for Sir Knights, including Templar Ritualist, the History of the Medieval Knights Templar and the Commissioned Templar Chaplain program.</p><p><a class="btn" href="{EDUCATION}" rel="noopener">Browse courses</a></p></div>
-<div class="band"><p class="kicker">Leadership</p><h2>York Rite Leadership Program</h2><p>Self improvement, understanding others and powerful communication: training that builds teams and empowers leaders in the Commandery and beyond.</p><p><a class="btn" href="https://yorkriteleadership.org/" rel="noopener">Learn more</a></p></div>
+<div class="band"><p class="kicker">Leadership</p><h2>York Rite Leadership Program</h2><p>Self improvement, understanding others and powerful communication: training that builds teams and empowers leaders in the Commandery and beyond.</p><p><a class="btn" href="https://yorkriteleadership.org/" rel="noopener">Visit the Leadership Program</a></p></div>
 </section>
 </div>
 """
